@@ -13,3 +13,7 @@ def mul(a, b):
 def f1(x):
     return x + 1
 # corrupt 1
+
+
+def f1(x):
+    return x + 1
