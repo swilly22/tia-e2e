@@ -12,3 +12,8 @@ def test_sub():
 def test_f1():
     from calc.ops import f1
     assert f1(0) == 1
+
+
+def test_f1():
+    from calc.ops import f1
+    assert f1(0) == 1
