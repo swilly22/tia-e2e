@@ -7,3 +7,4 @@ def square(x):
 
 def rect(w, h):
     return mul(w, h)
+# a
