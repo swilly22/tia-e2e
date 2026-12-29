@@ -7,3 +7,8 @@ def test_add():
 
 def test_sub():
     assert sub(5, 3) == 2
+
+
+def test_f1():
+    from calc.ops import f1
+    assert f1(0) == 1
