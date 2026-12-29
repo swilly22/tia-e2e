@@ -7,3 +7,8 @@ def test_square():
 
 def test_rect():
     assert rect(2, 4) == 8
+
+
+def test_f2():
+    from calc.geo import f2
+    assert f2(0) == 2

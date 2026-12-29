@@ -14,3 +14,7 @@ def rect(w, h):
 # a
 # b
 # c
+
+
+def f2(x):
+    return x + 2
