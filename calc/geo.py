@@ -12,3 +12,4 @@ def rect(w, h):
 # c
 # after eviction
 # a
+# b
